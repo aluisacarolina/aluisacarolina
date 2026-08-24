@@ -1,0 +1,8 @@
+# O essencial
+langchain>=1.0
+langchain-anthropic>=1.0
+python-dotenv>=1.0
+
+# Para o exemplo de RAG (06) — retriever por palavras-chave, sem precisar de embeddings pagos
+langchain-community>=0.4
+rank_bm25>=0.2
